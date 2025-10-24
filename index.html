@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ДСМ-груп — строительство промышленных и коммерческих объектов под ключ</title>
+  <meta name="description" content="ДСМ-груп: генподряд, проектирование и строительство промышленных и коммерческих объектов по России. Складские и логистические комплексы, производственные корпуса, торговые и офисные здания, инженерные сети. Смета за 24 часа." />
+  <meta name="keywords" content="строительство, генподряд, промышленное строительство, коммерческая недвижимость, склады, логистика, завод, ТРЦ, офисы, проектирование, реконструкция" />
+  <link rel="canonical" href="https://example.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ДСМ-груп — строительство промышленных и коммерческих объектов под ключ" />
+  <meta property="og:description" content="Генподряд, проектирование, строительство. Сроки, безопасность, качество. Смета за 24 часа." />
+  <meta property="og:site_name" content="ДСМ-груп" />
+  <meta property="og:image" content="https://dummyimage.com/1200x630/0b1220/ffffff&text=%D0%94%D0%A1%D0%9C-%D0%B3%D1%80%D1%83%D0%BF" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect width=%27100%27 height=%27100%27 rx=%2715%27 fill=%27%231D4ED8%27/%3E%3Ctext x=%2750%27 y=%2758%27 font-size=%2758%27 text-anchor=%27middle%27 fill=%27white%27 font-family=%27Arial%27%3E%D0%94%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --brand:#1D4ED8; /* синий */
+      --accent:#F59E0B; /* янтарный */
+      --bg:#0B1220;
+      --card:#0F172A;
+      --text:#0F172A;
+      --muted:#6B7280;
+      --line:#E5E7EB;
+      --surface:#FFFFFF;
+      --success:#10B981;
+      --danger:#EF4444;
+      --radius:14px;
+      --shadow:0 10px 30px rgba(3,7,18,.12);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0}
+    body{
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+      color:var(--text);
+      background:#F3F4F6;
+      line-height:1.55;
+    }
+    a{color:var(--brand);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:1180px;margin:0 auto;padding:0 20px}
+    header.topbar{
+      position:sticky;top:0;z-index:40;
+      backdrop-filter:saturate(180%) blur(10px);
+      background:rgba(255,255,255,.85);
+      border-bottom:1px solid var(--line);
+    }
+    .nav{
+      display:flex;align-items:center;justify-content:space-between;
+      height:70px;
+    }
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+    .brand-badge{
+      width:40px;height:40px;border-radius:10px;background:var(--brand);
+      display:grid;place-items:center;color:#fff;font-weight:800
+    }
+    .brand-title{font-weight:800;color:#0B1220;letter-spacing:.2px}
+    .brand-sub{font-size:12px;color:var(--muted);margin-top:-4px}
+    .menu{display:flex;gap:24px;align-items:center}
+    .menu a{color:#0B1220;font-weight:500}
+    .cta{
+      display:inline-flex;align-items:center;gap:10px;
+      background:var(--brand);color:#fff;border:0;
+      padding:12px 18px;border-radius:12px;font-weight:700;
+      box-shadow:var(--shadow);cursor:pointer
+    }
+    .cta.secondary{background:#fff;color:var(--brand);border:1px solid var(--brand)}
+    .hero{
+      background:
+        radial-gradient(1200px 600px at 80% -10%, rgba(29,78,216,.25), transparent 60%),
+        url('https://images.unsplash.com/photo-1523861751938-68b767b803f6?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat,
+        var(--bg);
+      color:#fff;
+    }
+    .hero .wrap{backdrop-filter:brightness(.9);padding:80px 0}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+    .eyebrow{display:inline-block;background:rgba(255,255,255,.14);padding:6px 10px;border-radius:30px;font-size:13px;letter-spacing:.4px}
+    h1{font-size:44px;line-height:1.1;margin:16px 0 14px;font-weight:800}
+    .lead{font-size:18px;color:#E5E7EB;max-width:720px}
+    .hero-cta{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
+    .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
+    .kpi{
+      background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+      padding:14px;border-radius:12px
+    }
+    .kpi strong{display:block;font-size:22px}
+    .section{padding:64px 0;background:#fff}
+    .section.alt{background:#F9FAFB}
+    h2{font-size:34px;margin:0 0 12px}
+    .sub{color:var(--muted);margin-bottom:26px}
+    .grid{display:grid;gap:20px}
+    .grid.cols-3{grid-template-columns:repeat(3,1fr)}
+    .grid.cols-4{grid-template-columns:repeat(4,1fr)}
+    .card{
+      background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+      box-shadow:0 3px 16px rgba(2,6,23,.06);padding:20px
+    }
+    .icon{
+      width:38px;height:38px;border-radius:10px;background:#EEF2FF;
+      display:grid;place-items:center;color:var(--brand);margin-bottom:10px
+    }
+    .list{margin:8px 0 0;padding-left:18px;color:#4B5563}
+    .list li{margin:6px 0}
+    .badge{display:inline-flex;align-items:center;gap:8px;padding:7px 10px;border:1px dashed var(--line);border-radius:999px;color:#374151;background:#fff}
+    .process{counter-reset:step}
+    .step{
+      position:relative;padding-left:52px
+    }
+    .step::before{
+      counter-increment:step;content:counter(step);
+      position:absolute;left:0;top:2px;width:36px;height:36px;border-radius:10px;
+      background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700
+    }
+    .project{
+      display:grid;grid-template-columns:.9fr 1.1fr;gap:18px;align-items:center
+    }
+    .project img{width:100%;height:220px;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
+    .dl{display:grid;grid-template-columns:160px 1fr;gap:8px;margin-top:8px}
+    .dl div:nth-child(odd){color:#6B7280}
+    .pill{display:inline-block;background:#FEF3C7;color:#92400E;border:1px solid #F59E0B;padding:4px 10px;border-radius:999px;font-size:13px}
+    .quote{
+      background:linear-gradient(180deg,#FFFFFF 0%,#F8FAFC 100%);
+      border:1px solid var(--line);border-radius:16px;padding:18px
+    }
+    .faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px}
+    .faq summary{font-weight:600;cursor:pointer}
+    .form{
+      background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:var(--shadow)
+    }
+    .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    label{font-weight:600;font-size:14px;margin-bottom:6px;display:block}
+    input,select,textarea{
+      width:100%;padding:12px 12px;border:1px solid #D1D5DB;border-radius:12px;background:#fff;font:inherit
+    }
+    textarea{min-height:120px;resize:vertical}
+    .help{font-size:12px;color:var(--muted)}
+    .status{margin-top:10px;font-size:14px}
+    .map{
+      border-radius:14px;border:1px solid var(--line);overflow:hidden;height:260px;
+      background:linear-gradient(135deg,#E5E7EB,#F3F4F6)
+      center/cover no-repeat;
+      display:grid;place-items:center;color:#6B7280
+    }
+    footer{background:#0B1220;color:#CBD5E1;padding:36px 0}
+    footer a{color:#93C5FD}
+    .foot-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:20px}
+    .legal{font-size:12px;color:#9CA3AF;margin-top:10px}
+    .chips{display:flex;gap:8px;flex-wrap:wrap}
+    .chips .chip{background:#E5E7EB;color:#374151;border-radius:999px;padding:6px 10px;font-size:13px}
+    .geo{display:flex;gap:10px;flex-wrap:wrap}
+    .geo .badge{background:#fff}
+    .muted{color:#6B7280}
+    .danger{color:var(--danger)}
+    @media (max-width:1024px){
+      .hero-grid,.project{grid-template-columns:1fr}
+      .kpis{grid-template-columns:repeat(2,1fr)}
+      .grid.cols-3{grid-template-columns:repeat(2,1fr)}
+      .grid.cols-4{grid-template-columns:repeat(2,1fr)}
+      .foot-grid{grid-template-columns:1fr 1fr}
+    }
+    @media (max-width:640px){
+      .menu{display:none}
+      .kpis{grid-template-columns:1fr}
+      .grid.cols-3,.grid.cols-4{grid-template-columns:1fr}
+      .row{grid-template-columns:1fr}
+      h1{font-size:34px}
+      h2{font-size:28px}
+      .nav{height:64px}
+    }
+    /* utility */
+    .mt-0{margin-top:0}.mt-8{margin-top:8px}.mt-10{margin-top:10px}.mt-12{margin-top:12px}.mt-16{margin-top:16px}.mt-20{margin-top:20px}.mt-24{margin-top:24px}.mt-28{margin-top:28px}.mt-32{margin-top:32px}
+    .center{display:flex;align-items:center;gap:10px}
+    .nowrap{white-space:nowrap}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Organization",
+    "name":"ДСМ-груп",
+    "alternateName":"DSM-group",
+    "url":"https://example.com",
+    "logo":"https://dummyimage.com/512x512/1D4ED8/ffffff&text=DSM",
+    "sameAs": [],
+    "description":"Строительство промышленных и коммерческих объектов под ключ. Генподряд, проектирование, инженерные системы, реконструкция.",
+    "areaServed":"RU",
+    "foundingDate":"2011",
+    "knowsAbout":[
+      "Генподряд",
+      "Промышленное строительство",
+      "Складские и логистические комплексы",
+      "Проектирование",
+      "Инженерные сети",
+      "Реконструкция"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a href="#main" class="visually-hidden">Перейти к содержимому</a>
+
+  <header class="topbar" role="banner">
+    <div class="container nav">
+      <a class="brand" href="#">
+        <div class="brand-badge" aria-hidden="true">Д</div>
+        <div>
+          <div class="brand-title">ДСМ-груп</div>
+          <div class="brand-sub">Строим для бизнеса</div>
+        </div>
+      </a>
+      <nav class="menu" aria-label="Главное меню">
+        <a href="#services">Услуги</a>
+        <a href="#projects">Проекты</a>
+        <a href="#process">Процесс</a>
+        <a href="#why">Преимущества</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contacts">Контакты</a>
+        <button class="cta" onclick="document.getElementById('quote').scrollIntoView({behavior:'smooth'})">
+          Получить смету
+          <span aria-hidden="true">➜</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Генподряд • Проектирование • Ввод в эксплуатацию</span>
+          <h1>Промышленные и коммерческие объекты под ключ</h1>
+          <p class="lead">ДСМ-груп — полный цикл: от идеи и предпроекта до стройки и передачи объекта. Сроки, безопасность и качество — в приоритете. Предварительная смета в течение 24 часов.</p>
+          <div class="hero-cta">
+            <button class="cta" onclick="document.getElementById('quote').scrollIntoView({behavior:'smooth'})">Запросить смету</button>
+            <a class="cta secondary" href="#projects">Смотреть проекты</a>
+          </div>
+          <div class="kpis">
+            <div class="kpi"><strong>15+ лет</strong><span>в строительстве</span></div>
+            <div class="kpi"><strong>2,1 млн м²</strong><span>построенной площади</span></div>
+            <div class="kpi"><strong>98%</strong><span>объектов вовремя</span></div>
+            <div class="kpi"><strong>0 LTI</strong><span>серьёзных инцидентов</span></div>
+          </div>
+        </div>
+        <div>
+          <div class="card">
+            <div class="badge">Документы: СРО • ISO 9001/14001/45001</div>
+            <p class="mt-12">Работаем по всей России и ЕАЭС. Фиксируем срок и цену в договоре. Прозрачная отчётность и авторский надзор. Интеграция BIM и 4D‑планирования.</p>
+            <div class="chips mt-12">
+              <div class="chip">Промпредприятия</div>
+              <div class="chip">Склад/Логистика</div>
+              <div class="chip">Торговые центры</div>
+              <div class="chip">Офисы</div>
+              <div class="chip">Реконструкция</div>
+            </div>
+            <p class="help mt-12">Документы и свидетельства предоставим по запросу.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main id="main" tabindex="-1">
+    <section id="services" class="section">
+      <div class="container">
+        <h2>Услуги</h2>
+        <p class="sub">Закрываем полный цикл реализации объектов капитального строительства.</p>
+        <div class="grid cols-3">
+          <div class="card">
+            <div class="icon">🏗️</div>
+            <h3>Генподряд</h3>
+            <ul class="list">
+              <li>Управление сроками, бюджетом и рисками</li>
+              <li>Подбор и контроль субподрядчиков</li>
+              <li>Комплектация материалами и оборудованием</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="icon">📐</div>
+            <h3>Проектирование и обследование</h3>
+            <ul class="list">
+              <li>Предпроектные решения, ТЭП, BIM‑моделирование</li>
+              <li>Инженерные изыскания и обследование зданий</li>
+              <li>Проекты разделов АР/КР/ОВ/ВК/ЭО/СС</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="icon">🏭</div>
+            <h3>Промышленные здания</h3>
+            <ul class="list">
+              <li>Производственные корпуса, цеха, вспомогательные здания</li>
+              <li>ЖБ и металлокаркасы, КМ/КМД</li>
+              <li>Технологические проёмы, мостовые краны</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="icon">📦</div>
+            <h3>Складские и логистические комплексы</h3>
+            <ul class="list">
+              <li>Классы A/A+ с доковыми зонами и спринклерами</li>
+              <li>Температурные режимы, стеллажные системы</li>
+              <li>АСУ ТП, WMS‑инфраструктура</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="icon">🏢</div>
+            <h3>Торговые и офисные объекты</h3>
+            <ul class="list">
+              <li>ТРЦ, street‑retail, бизнес‑центры</li>
+              <li>Fit‑out, инженерные сети, отделка</li>
+              <li>Навигация и МГН</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="icon">🔧</div>
+            <h3>Инженерные системы</h3>
+            <ul class="list">
+              <li>ОВ/ВК/ЭО/СС, пожарная безопасность</li>
+              <li>Холодоснабжение, вентиляция, дымоудаление</li>
+              <li>СКУД, видеонаблюдение, слаботочные сети</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="icon">♻️</div>
+            <h3>Реконструкция и модернизация</h3>
+            <ul class="list">
+              <li>Усиление конструкций, изменение планировок</li>
+              <li>Работы без остановки производства</li>
+              <li>Повышение энергоэффективности</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="icon">🧱</div>
+            <h3>Нулевой цикл и каркас</h3>
+            <ul class="list">
+              <li>Фундаменты, плиты, дренажи</li>
+              <li>ЖБ/металлоконструкции, ограждающие конструкции</li>
+              <li>Промышленные полы, кровли</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="icon">📋</div>
+            <h3>Сопровождение и ввод</h3>
+            <ul class="list">
+              <li>Согласования, экспертиза, техзаказчик</li>
+              <li>ПНР, исполнительная документация</li>
+              <li>Ввод в эксплуатацию, гарантия до 5 лет</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="mt-24">
+          <span class="pill">Отрасли</span>
+          <div class="chips mt-12">
+            <div class="chip">Логистика и e‑commerce</div>
+            <div class="chip">Пищевая промышленность</div>
+            <div class="chip">Фарма и химия</div>
+            <div class="chip">FMCG и ритейл</div>
+            <div class="chip">Агро</div>
+            <div class="chip">Энергетика</div>
+            <div class="chip">Дата‑центры</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="section alt">
+      <div class="container">
+        <h2>Как мы работаем</h2>
+        <p class="sub">Прозрачный процесс и контроль на каждом этапе.</p>
+        <div class="grid cols-3 process">
+          <div class="card step">
+            <h3>Запрос и бриф</h3>
+            <p class="mt-8">Понимаем цели, ограничения, сроки, бюджет. Подписываем NDA при необходимости.</p>
+          </div>
+          <div class="card step">
+            <h3>Аналитика и смета</h3>
+            <p class="mt-8">Предварительная смета и календарный план 24–72 часа. Оптимизации по стоимости и срокам.</p>
+          </div>
+          <div class="card step">
+            <h3>Договор и графики</h3>
+            <p class="mt-8">Фиксируем KPI, контрольные точки, ответственность и SLA.</p>
+          </div>
+          <div class="card step">
+            <h3>Проектирование</h3>
+            <p class="mt-8">BIM/4D, коллизии, спецификации, экспертиза. Параллелим с мобилизацией.</p>
+          </div>
+          <div class="card step">
+            <h3>Строительство</h3>
+            <p class="mt-8">Еженедельные отчёты, HSE‑инспекции, входной контроль материалов, авторский надзор.</p>
+          </div>
+          <div class="card step">
+            <h3>ПНР и ввод</h3>
+            <p class="mt-8">Пусконаладка, обучение персонала, исполнительная документация, ввод и гарантийная поддержка.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Выбранные проекты</h2>
+        <p class="sub">Несколько кейсов с ключевыми метриками. Полный портфель — по запросу.</p>
+
+        <div class="card project">
+          <img alt="Логистический комплекс" src="https://images.unsplash.com/photo-1590318230018-ed3a5f0a1a25?q=80&w=1200&auto=format&fit=crop" />
+          <div>
+            <h3>Логистический центр «Север»</h3>
+            <div class="dl">
+              <div>Локация</div><div>Московская область</div>
+              <div>Площадь</div><div>62 000 м², класс A+</div>
+              <div>Срок</div><div>11 месяцев</div>
+              <div>Роль</div><div>Генподряд</div>
+            </div>
+            <ul class="list mt-8">
+              <li>120 доков, потолки 12,5 м, полы FM2</li>
+              <li>Спринклерная система ESFR, адресная пожарка</li>
+              <li>Интеграция с WMS, энергомониторинг</li>
+            </ul>
+            <p class="mt-8"><strong>Результат:</strong> запуск на 6 недель раньше графика, экономия CAPEX 7,8%.</p>
+          </div>
+        </div>
+
+        <div class="card project mt-20">
+          <img alt="Производственный корпус" src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?q=80&w=1200&auto=format&fit=crop" />
+          <div>
+            <h3>Производственный корпус пищевой промышленности</h3>
+            <div class="dl">
+              <div>Локация</div><div>Нижегородская область</div>
+              <div>Площадь</div><div>24 800 м²</div>
+              <div>Срок</div><div>14 месяцев</div>
+              <div>Роль</div><div>Генподряд + проектирование</div>
+            </div>
+            <ul class="list mt-8">
+              <li>Чистые зоны ISO 8, санитарные шлюзы</li>
+              <li>Холодоснабжение, аммиакопровод</li>
+              <li>Технологические проёмы под линии</li>
+            </ul>
+            <p class="mt-8"><strong>Результат:</strong> сертификация HACCP, снижение энергопотребления на 18%.</p>
+          </div>
+        </div>
+
+        <div class="card project mt-20">
+          <img alt="Торгово-офисный комплекс" src="https://images.unsplash.com/photo-1536268748181-58e22ee3d2fd?q=80&w=1200&auto=format&fit=crop" />
+          <div>
+            <h3>Торгово‑офисный комплекс «Квартал»</h3>
+            <div class="dl">
+              <div>Локация</div><div>Казань</div>
+              <div>Площадь</div><div>38 500 м²</div>
+              <div>Срок</div><div>12 месяцев</div>
+              <div>Роль</div><div>Генподряд</div>
+            </div>
+            <ul class="list mt-8">
+              <li>Фасады вентильруемые и остекление unitized</li>
+              <li>Подземная парковка 420 м/м</li>
+              <li>BMS, зелёные технологии, МГН</li>
+            </ul>
+            <p class="mt-8"><strong>Результат:</strong> класс энергоэффективности «А», посещаемость выше плана на 12%.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="why" class="section alt">
+      <div class="container">
+        <h2>Почему ДСМ-груп</h2>
+        <p class="sub">Фокус на предсказуемости результата: сроки, бюджет, безопасность.</p>
+        <div class="grid cols-3">
+          <div class="card">
+            <div class="icon">🗓️</div>
+            <h3>Фиксируем сроки и цену</h3>
+            <p>Жёсткая дисциплина графика, управляемые риски, KPI в договоре.</p>
+          </div>
+          <div class="card">
+            <div class="icon">🔍</div>
+            <h3>Прозрачность</h3>
+            <p>Еженедельные отчёты, фото/видео, дроны, Power BI‑дашборды.</p>
+          </div>
+          <div class="card">
+            <div class="icon">🛡️</div>
+            <h3>Безопасность HSE</h3>
+            <p>Нулевой травматизм LTI. Инструктажи, инспекции, аудит подрядчиков.</p>
+          </div>
+          <div class="card">
+            <div class="icon">🧠</div>
+            <h3>BIM и 4D‑планирование</h3>
+            <p>Коллизии на этапе проекта, точные объёмы и сроки в модели.</p>
+          </div>
+          <div class="card">
+            <div class="icon">⚙️</div>
+            <h3>Сильная инженерия</h3>
+            <p>Собственная служба ПТО, авторский надзор, входной контроль.</p>
+          </div>
+          <div class="card">
+            <div class="icon">🤝</div>
+            <h3>Проверенные подрядчики</h3>
+            <p>Только квалифицированные бригады с историей и KPI по качеству.</p>
+          </div>
+        </div>
+
+        <div class="grid cols-3 mt-24">
+          <div class="quote">
+            <p>«Команда ДСМ-груп вывела объект в эксплуатацию раньше срока при соблюдении бюджета. Отличная коммуникация и порядок на площадке»</p>
+            <p class="muted mt-8">— Андрей К., директор по CAPEX, АО «Вектор»</p>
+          </div>
+          <div class="quote">
+            <p>«Качественный проект и грамотное управление рисками. Отдельно отмечу исполнительную документацию — всё образцово»</p>
+            <p class="muted mt-8">— Марина Т., техзаказчик, ООО «Логистикс»</p>
+          </div>
+          <div class="quote">
+            <p>«Хорошая производственная культура и сильная HSE‑повестка. Рекомендуем как надёжного генподрядчика»</p>
+            <p class="muted mt-8">— Сергей Н., руководитель проекта, ГК «Протон»</p>
+          </div>
+        </div>
+
+        <div class="mt-24">
+          <span class="pill">География</span>
+          <div class="geo mt-12">
+            <span class="badge">Москва</span>
+            <span class="badge">Московская обл.</span>
+            <span class="badge">ЦФО</span>
+            <span class="badge">ПФО</span>
+            <span class="badge">ЮФО</span>
+            <span class="badge">СЗФО</span>
+            <span class="badge">ЕАЭС</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tech" class="section">
+      <div class="container">
+        <h2>Качество, безопасность и технологии</h2>
+        <p class="sub">Стандарты и инструменты, которые превращают планы в результат.</p>
+        <div class="grid cols-3">
+          <div class="card">
+            <h3>Системы менеджмента</h3>
+            <ul class="list">
+              <li>ISO 9001 — качество</li>
+              <li>ISO 14001 — экология</li>
+              <li>ISO 45001 — охрана труда</li>
+              <li>Внутренние регламенты и чек‑листы</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Технологии</h3>
+            <ul class="list">
+              <li>BIM/4D, clash‑контроль, спецификации</li>
+              <li>Дроны, лазерное сканирование, фотофиксация</li>
+              <li>Lean‑процессы, Last Planner System</li>
+              <li>Предиктивное планирование и BI‑отчёты</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Охрана труда</h3>
+            <ul class="list">
+              <li>HSE‑инструктажи, PPE, Permit to Work</li>
+              <li>Ежедневные обходы и аудит подрядчиков</li>
+              <li>Непримиримость к нарушениям (Zero Harm)</li>
+            </ul>
+          </div>
+        </div>
+        <p class="help mt-12">СРО, лицензии и сертификаты предоставим по запросу.</p>
+      </div>
+    </section>
+
+    <section id="faq" class="section alt">
+      <div class="container">
+        <h2>Частые вопросы</h2>
+        <div class="grid cols-3 faq">
+          <details open>
+            <summary>Сколько занимает подготовка сметы?</summary>
+            <p class="mt-8">Предварительную смету и календарный план предоставим в течение 24–72 часов после получения исходных данных (планировок/ТЗ/ТЭП).</p>
+          </details>
+          <details>
+            <summary>Какие гарантии вы даёте?</summary>
+            <p class="mt-8">Гарантия на конструкции — до 5 лет, на отделку и инженерные системы — 1–3 года. Условия фиксируем в договоре.</p>
+          </details>
+          <details>
+            <summary>Вы работаете с действующими производствами?</summary>
+            <p class="mt-8">Да. Планируем работы по «окнам», обеспечиваем пыле‑ и шумозащиту, безопасность персонала и непрерывность технологических процессов.</p>
+          </details>
+          <details>
+            <summary>Как формируется цена?</summary>
+            <p class="mt-8">На основании смет по объёмам, спецификаций, коммерческих предложений и календарного плана. Прозрачная структура цены и расшифровка статей.</p>
+          </details>
+          <details>
+            <summary>Можно ли подключить собственных поставщиков?</summary>
+            <p class="mt-8">Да, работаем по смешанной схеме. Поставщиков проверим по качеству и срокам, учтём в графике и рисках.</p>
+          </details>
+          <details>
+            <summary>Где вы работаете?</summary>
+            <p class="mt-8">Москва и регионы РФ, проекты в ЕАЭС. Мобилизуем площадку и штаб в течение 2–4 недель.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="quote" class="section">
+      <div class="container">
+        <h2>Запросите смету</h2>
+        <p class="sub">Оставьте контакты и краткое описание — вернёмся с предварительным решением в течение 24 часов.</p>
+        <form class="form" id="leadForm" novalidate>
+          <div class="row">
+            <div>
+              <label for="name">Имя и компания</label>
+              <input id="name" name="name" placeholder="Иван Петров, ООО «Пример»" required />
+            </div>
+            <div>
+              <label for="phone">Телефон</label>
+              <input id="phone" name="phone" placeholder="+7 (xxx) xxx-xx-xx" required />
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input id="email" type="email" name="email" placeholder="you@example.com" required />
+            </div>
+            <div>
+              <label for="type">Тип объекта</label>
+              <select id="type" name="type" required>
+                <option value="">Выберите...</option>
+                <option>Склад / Логистика</option>
+                <option>Производство</option>
+                <option>Торговый объект</option>
+                <option>Офис / Бизнес‑центр</option>
+                <option>Реконструкция</option>
+              </select>
+            </div>
+            <div>
+              <label for="area">Площадь, м²</label>
+              <input id="area" name="area" placeholder="Например, 25000" />
+            </div>
+            <div>
+              <label for="city">Город</label>
+              <input id="city" name="city" placeholder="Город/регион" />
+            </div>
+          </div>
+          <div class="mt-12">
+            <label for="msg">Кратко о проекте</label>
+            <textarea id="msg" name="message" placeholder="Стадия, сроки, ключевые требования, бюджетные рамки..."></textarea>
+          </div>
+          <div class="mt-12 center">
+            <input type="checkbox" id="agree" required />
+            <label for="agree" class="muted">Согласен(на) с условиями обработки данных и политикой конфиденциальности</label>
+          </div>
+          <div class="mt-12 center">
+            <button class="cta" type="submit">Отправить запрос</button>
+            <span class="help">Или напишите нам: <a href="mailto:info@dsm-group.example">info@dsm-group.example</a></span>
+          </div>
+          <div id="formStatus" class="status"></div>
+          <p class="help mt-8">Мы не передаем контакты третьим лицам.</p>
+        </form>
+      </div>
+    </section>
+
+    <section id="contacts" class="section alt">
+      <div class="container">
+        <h2>Контакты</h2>
+        <div class="grid cols-3">
+          <div class="card">
+            <h3>ДСМ-груп</h3>
+            <p>Адрес (для примера): г. Москва, ул. Строителей, 10</p>
+            <p>Тел.: <a href="tel:+74951234567">+7 (495) 123‑45‑67</a></p>
+            <p>Email: <a href="mailto:info@dsm-group.example">info@dsm-group.example</a></p>
+            <p>График: Пн‑Пт 09:00–19:00</p>
+            <p class="help">Реквизиты (ИНН/КПП/ОГРН) предоставим по запросу.</p>
+          </div>
+          <div class="card">
+            <h3>Для тендеров и закупок</h3>
+            <p>Коммерческие запросы: <a href="mailto:tender@dsm-group.example">tender@dsm-group.example</a></p>
+            <p>Подрядчикам: <a href="mailto:scm@dsm-group.example">scm@dsm-group.example</a></p>
+            <p>Карьерные вопросы: <a href="mailto:hr@dsm-group.example">hr@dsm-group.example</a></p>
+            <p class="help">Прикладывайте ТЗ, схемы, сроки и критерии оценки.</p>
+          </div>
+          <div class="map">
+            Карта офиса / объекта — вставьте виджет Яндекс.Карт
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="foot-grid">
+        <div>
+          <div class="brand" style="text-decoration:none">
+            <div class="brand-badge" aria-hidden="true">Д</div>
+            <div>
+              <div class="brand-title" style="color:#fff">ДСМ-груп</div>
+              <div class="brand-sub">Строительство под ключ</div>
+            </div>
+          </div>
+          <p class="legal">© 2025 ООО «ДСМ-груп». Все права защищены.</p>
+          <p class="legal">Информация на сайте носит ознакомительный характер и не является публичной офертой.</p>
+        </div>
+        <div>
+          <h4>Навигация</h4>
+          <p><a href="#services">Услуги</a> · <a href="#projects">Проекты</a> · <a href="#process">Процесс</a> · <a href="#faq">FAQ</a> · <a href="#contacts">Контакты</a></p>
+          <p><a href="#" onclick="alert('Раздел в разработке')">Политика конфиденциальности</a></p>
+        </div>
+        <div>
+          <h4>Соцсети</h4>
+          <p><a href="#" onclick="alert('Ссылка для примера')">Telegram</a> · <a href="#" onclick="alert('Ссылка для примера')">VK</a> · <a href="#" onclick="alert('Ссылка для примера')">YouTube</a></p>
+          <p class="help">Подпишитесь, чтобы видеть наши стройки в реальном времени.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Простая валидация и «отправка» формы
+    const form = document.getElementById('leadForm');
+    const statusEl = document.getElementById('formStatus');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      statusEl.textContent = '';
+      const data = Object.fromEntries(new FormData(form).entries());
+
+      // Примитивная проверка
+      const errs = [];
+      if(!data.name || data.name.trim().length < 3) errs.push('Укажите имя и компанию');
+      if(!data.phone || data.phone.replace(/\\D/g,'').length < 10) errs.push('Укажите корректный телефон');
+      if(!data.email || !/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(data.email)) errs.push('Укажите корректный email');
+      if(!document.getElementById('agree').checked) errs.push('Подтвердите согласие с политикой');
+
+      if(errs.length){
+        statusEl.textContent = errs.join(' · ');
+        statusEl.className = 'status danger';
+        return;
+      }
+
+      // Демонстрационная отправка (замените на свой endpoint)
+      try{
+        const resp = await fetch('https://httpbin.org/post', {
+          method:'POST',
+          headers:{'Content-Type':'application/json'},
+          body: JSON.stringify({source:'site', ...data})
+        });
+        if(resp.ok){
+          statusEl.textContent = 'Спасибо! Мы свяжемся с вами в течение рабочего дня.';
+          statusEl.className = 'status';
+          form.reset();
+        }else{
+          throw new Error('Network');
+        }
+      }catch(err){
+        statusEl.textContent = 'Не удалось отправить форму. Попробуйте ещё раз или напишите на info@dsm-group.example';
+        statusEl.className = 'status danger';
+      }
+    });
+
+    // Плавный скролл для якорей
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const id = a.getAttribute('href').slice(1);
+        const el = document.getElementById(id);
+        if(el){
+          e.preventDefault();
+          el.scrollIntoView({behavior:'smooth', block:'start'});
+        }
+      })
+    })
+  </script>
+</body>
+</html>`;
+
+  try {
+    const resp = await fetch("https://codesandbox.io/api/v1/sandboxes/define?json=1", {
+      method: "POST",
+      headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({ files: { "index.html": { content: html } } })
+    });
+    const data = await resp.json();
+    const url = `https://codesandbox.io/s/${data.sandbox_id}?file=/index.html`;
+    console.log("Ссылка на превью:", url);
+    window.open(url, "_blank");
+  } catch (e) {
+    console.error("Не удалось создать песочницу:", e);
+  }
+})();
